@@ -1,0 +1,11 @@
+plugins{
+    id 'application'
+}
+application{
+    mainClass='main.Main'
+}
+jar{
+    manifest{
+        attributes 'Main-Class' : 'main.Main'
+    }
+}
